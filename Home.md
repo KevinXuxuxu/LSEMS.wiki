@@ -7,8 +7,8 @@
 - [Structure](https://github.com/KevinXuxuxu/LSEMS/wiki#structure)
 - [Pipeline](https://github.com/KevinXuxuxu/LSEMS/wiki#pipeline)
 - [Data Model](https://github.com/KevinXuxuxu/LSEMS/wiki#data-model)
-- [Tutorial](https://github.com/KevinXuxuxu/LSEMS/wiki/Tutorial#tutorial)
-- [Code Documentation](https://github.com/KevinXuxuxu/LSEMS/wiki/Code-Documentation#code-documentation)
+- [Tutorial](https://github.com/KevinXuxuxu/LSEMS/wiki/Tutorial)
+- [Code Documentation](https://github.com/KevinXuxuxu/LSEMS/wiki/Code-Documentation)
 
 ##Structure
 The system is developed on two open source project:
