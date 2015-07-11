@@ -6,7 +6,6 @@ This tutorial will lead you through the pipeline with examples of the system's k
 - [Pipeline](https://github.com/KevinXuxuxu/LSEMS/wiki#pipeline)
 - [Data Model](https://github.com/KevinXuxuxu/LSEMS/wiki#data-model)
 - [Tutorial](https://github.com/KevinXuxuxu/LSEMS/wiki/Tutorial#tutorial)
-    - hhe
 - [Code Documentation](https://github.com/KevinXuxuxu/LSEMS/wiki/Code-Documentation#code-documentation)
 
 
