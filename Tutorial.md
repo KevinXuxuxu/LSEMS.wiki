@@ -1,6 +1,13 @@
+## Navigate
 
-##Tutorial
+- [Structure](https://github.com/KevinXuxuxu/LSEMS/wiki#structure)
+- [Pipeline](https://github.com/KevinXuxuxu/LSEMS/wiki#pipeline)
+- [Data Model](https://github.com/KevinXuxuxu/LSEMS/wiki#data-model)
+- [Tutorial](https://github.com/KevinXuxuxu/LSEMS/wiki/Tutorial#tutorial)
+- [Code Documentation](https://github.com/KevinXuxuxu/LSEMS/wiki/Code-Documentation#code-documentation)
+
 This tutorial will lead you through the pipeline with examples of the system's key functionalities.
+
 ### Registration
 - After connecting to VPN, type <http://10.2.2.31> to open the main page of GitLab for registration.
 
