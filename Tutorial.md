@@ -1,6 +1,6 @@
 This tutorial will lead you through the pipeline with examples of the system's key functionalities.
 
-## Navigate
+### Navigate
 
 - [Structure](https://github.com/KevinXuxuxu/LSEMS/wiki#structure)
 - [Pipeline](https://github.com/KevinXuxuxu/LSEMS/wiki#pipeline)
