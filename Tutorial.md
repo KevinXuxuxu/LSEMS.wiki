@@ -1,6 +1,3 @@
-# LSEMS
-> This is the manual for LSEMS (Data Hub system)
-> > LSEMS stands for Large Scale Experiment Management System
 
 ##Tutorial
 This tutorial will lead you through the pipeline with examples of the system's key functionalities.
