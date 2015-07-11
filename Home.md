@@ -2,6 +2,11 @@
 > This is the manual for LSEMS (Data Hub system)
 > > LSEMS stands for Large Scale Experiment Management System
 
+## Navigate
+
+- [Structure](https://github.com/KevinXuxuxu/LSEMS/wiki#structure)
+- [Pipeline](https://github.com/KevinXuxuxu/LSEMS/wiki#pipeline)
+
 ##Structure
 The system is developed on two open source project:
 
