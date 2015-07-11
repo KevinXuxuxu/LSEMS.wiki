@@ -1,4 +1,10 @@
-## Code Documentation
+### Navigate
+
+- [Structure](https://github.com/KevinXuxuxu/LSEMS/wiki#structure)
+- [Pipeline](https://github.com/KevinXuxuxu/LSEMS/wiki#pipeline)
+- [Data Model](https://github.com/KevinXuxuxu/LSEMS/wiki#data-model)
+- [Tutorial](https://github.com/KevinXuxuxu/LSEMS/wiki/Tutorial#tutorial)
+- [Code Documentation](https://github.com/KevinXuxuxu/LSEMS/wiki/Code-Documentation#code-documentation)
 
 ### Data Management
 
