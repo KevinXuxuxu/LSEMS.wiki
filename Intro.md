@@ -1,7 +1,9 @@
 ##Introduction
 
 ###Background
-This project is initially determined to run a Bioinformatics experiment in large scale systems for efficiency. It involves multiple stages of image processing followed by a machine learning process. As a result, some image processing application is integrated into system, e.g. _Fiji_ and _EBImage_ (in R). Then the attention turns to the flexibility and expandability of the system so that more programming languages are supported. ...
+This project is initially determined to run a Bioinformatics experiment in large scale systems for efficiency. It involves multiple stages of image processing followed by a machine learning process. As a result, some image processing application is integrated into system, e.g. _Fiji_ and _EBImage_ (in R). Then the attention turns to 
+- the management of experiment datas, including the data structure and inner logic for the experiment context.
+- the flexibility and expandability of the system so that more programming languages are supported.
 
 ###Related Works
 There are researches around computational biology systems that making progress this year. <a href="http://thunder-project.org", style="margin:0 auto"> <img src="http://thunder-project.org/thunder/docs/_static/thunder_logo.png"> </a> is a library for analysing large-scale neural data build on Spark distributed computing system by [_Freeman Lab_](www.janelia.org/lab/freeman-lab). Though specialised in biological data analysis, Thunder is mainly a distributed computing library for neural science. Some theoretical strategies are also proposed for presenting biological computational experiments ([_A Quick Guide to Organizing Computational Biology Projects_, 2009, W.S.Noble](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424)). Related projects are also found with specialised purpose in molecular biology ([_Managing Reproducible Computational
