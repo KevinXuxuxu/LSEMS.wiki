@@ -4,6 +4,7 @@
 
 ## Navigate
 
+- [Introduction](https://github.com/KevinXuxuxu/LSEMS/wiki/Intro)
 - [Structure](https://github.com/KevinXuxuxu/LSEMS/wiki#structure)
 - [Pipeline](https://github.com/KevinXuxuxu/LSEMS/wiki#pipeline)
 - [Data Model](https://github.com/KevinXuxuxu/LSEMS/wiki#data-model)
